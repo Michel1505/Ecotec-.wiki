@@ -1,1 +1,1 @@
-![](https://i.postimg.cc/ZnrLKjkr/Validacion-de-usuarios.png)
+![](https://i.postimg.cc/vmFfDfzh/Validacion-de-usuarios.png)
