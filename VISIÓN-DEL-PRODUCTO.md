@@ -1,0 +1,2 @@
+
+_**Ecotec busca que las nuevas generaciones logren sensibilizarse en la implementación de material reciclable que son utilizadas en el uso cotidiano, llevando estos materiales a una transformación para una nueva utilidad. Mediante buenas prácticas que día a día alimentan nuestro sistema de información , donde encontraremos puntos de canje, información para el usuario y digitación de datos y algo más sobre nosotros.**_
