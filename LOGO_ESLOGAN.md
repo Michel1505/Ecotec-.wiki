@@ -1,0 +1,1 @@
+![](https://i.postimg.cc/V6p2rz7X/logotipo-ecotec.png)
